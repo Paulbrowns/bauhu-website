@@ -24,4 +24,16 @@ export const drawingBoardProjects = [
       { src: '/images/drawing-board/new-providence-entrance-day.png', alt: 'Entrance elevation rendering of a bespoke contemporary luxury residence in New Providence, The Bahamas' },
     ],
   },
+  {
+    slug: 'nassau',
+    title: 'Nassau',
+    location: 'The Bahamas',
+    category: 'Bespoke hurricane-resistant residence',
+    overview: 'A bespoke luxury home concept in Nassau, The Bahamas, designed for tropical indoor-outdoor living with expansive glazing, poolside entertaining and an open-plan kitchen. The design explores hurricane-resistant steel-frame construction and modular home building methods for a premium Caribbean residence.',
+    images: [
+      { src: '/images/drawing-board/nassau-poolside.png', alt: 'Poolside rendering of a luxury hurricane-resistant home concept in Nassau, The Bahamas, with infinity pool and tropical landscaping' },
+      { src: '/images/drawing-board/nassau-kitchen.png', alt: 'Open-plan kitchen and dining visualisation of a bespoke modular steel-frame home concept in Nassau, The Bahamas' },
+      { src: '/images/drawing-board/nassau-lewis-drive.png', alt: 'Lewis Drive entrance view of a contemporary hurricane-resistant steel-frame residence concept in Nassau, The Bahamas' },
+    ],
+  },
 ];
